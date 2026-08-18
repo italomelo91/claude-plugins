@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-plugins": {
+      "source": { "source": "github", "repo": "italomelo91/claude-plugins" }
+    }
+  },
+  "enabledPlugins": {
+    "ponytail@claude-plugins": true,
+    "caveman@claude-plugins": true,
+    "context-mode@claude-plugins": true,
+    "italo-skills@claude-plugins": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-plugins",
+  "description": "Marketplace pessoal de Italo Melo: skills próprias mais os plugins de terceiros que ele usa para codificar, num catálogo só.",
+  "owner": {
+    "name": "Italo Melo",
+    "url": "https://github.com/italomelo91"
+  },
+  "plugins": [
+    {
+      "name": "italo-skills",
+      "description": "Skills próprias de Italo Melo. Hoje: fuso-brasilia, que força America/Sao_Paulo em ClickUp, Todoist, Google Calendar e Gmail.",
+      "source": "./plugins/italo-skills",
+      "category": "productivity"
+    },
+    {
+      "name": "ponytail",
+      "description": "Modo dev sênior preguiçoso. Força a solução mais simples e curta que funciona: YAGNI, stdlib primeiro, sem abstração não pedida.",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "caveman",
+      "description": "Modo de comunicação ultracomprimido. Corta ~65% dos tokens de saída mantendo a precisão técnica.",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "context-mode",
+      "description": "Executa comandos e processa saídas grandes numa sandbox indexada, mantendo os bytes crus fora da janela de contexto.",
+      "source": {
+        "source": "github",
+        "repo": "mksglu/context-mode"
+      },
+      "category": "productivity"
+    }
+  ]
+}
